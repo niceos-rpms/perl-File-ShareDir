@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "File-ShareDir-1.118.tar.gz",
+      "gost12": "86a93e076fa77b7a6a37242d3ca003fd576f65df4d89b72ba968ae78767085bc",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "File-ShareDir-1.118.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/R/RE/REHSACK/File-ShareDir-1.118.tar.gz",
+      "sha256": "3bb2a20ba35df958dc0a4f2306fc05d903d8b8c4de3c8beefce17739d281c958",
+      "size": 29631,
+      "token": "https://cpan.metacpan.org/authors/id/R/RE/REHSACK/File-ShareDir-1.118.tar.gz",
+      "wanted": "File-ShareDir-1.118.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-File-ShareDir",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.118-1",
+    "name": "perl-File-ShareDir",
+    "release": "1",
+    "version": "1.118"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-File-ShareDir.spec",
+    "gost12": "0b3e0dd942284a1f74b845ad5212a0c5a32f878e1e2bebbfb05e597674faa176",
+    "preprocessed_sha256": "046d662acbda74d8794e53876a23e26bd7c5c25afa8daf89192ddebc8f836bf3",
+    "sha256": "8198a67246cc1c25f0c07e5a09c5bb48f78777fd0af1433486db2d6dbca54a61"
+  }
+}
